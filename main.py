@@ -14,7 +14,7 @@ from tools import save_report
 
 def main():
     print("Starting research agent...")
-    initial_state = {"topic": "The impact of AI on software development workflows", "iterations": 0}
+    initial_state = {"topic": "Impact of climate change on agricultural yield in Sub-Saharan Africa", "iterations": 0}
     
     # Run the agent
     result = advanced_agent.invoke(initial_state)
